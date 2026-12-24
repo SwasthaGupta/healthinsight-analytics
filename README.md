@@ -84,4 +84,5 @@ healthinsight-analytics/
 - The project is an independent portfolio prototype, not a production healthcare platform.
 
 ## Author
-Swastha Gupta
+Swastha
+
